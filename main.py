@@ -1,13 +1,16 @@
-"""Contest entry for "Your Cat's Name and Why It's Called That: One Line".
+"""Contest entry for "Your Cat's Name and Why It's Called That" (upgrade).
 
 One line of plain text, at most 280 characters: the cat's name and the
-real reason behind it — a chairman, a board, and motions carried by nap.
+real reason behind it. The upgrade trades the boardroom pun of the
+first version for a name with a whole arrival story inside it - she
+showed up the week the refund letter came and never contributed since.
+The name stuck because every part of it stayed true for years.
 Writes the entry text to /output/entry.txt (UTF-8, ending with a newline).
 """
 
 import os
 
-LINE = "Chairman Meow — he sits on the board (the ironing board), and every motion is carried because he falls asleep on it and nobody dares move him."
+LINE = "Tax Fraud - she appeared in our garden the week the refund letter came, contributes nothing, costs us money, and somehow the whole household protects her."
 OUTPUT_PATH = "/output/entry.txt"
 
 
